@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kumite Score</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="scoreboard" aria-label="Marcador de kumite">
+      <section class="fighter fighter-aka" aria-labelledby="aka-title">
+        <div class="fighter-header">
+          <h1 id="aka-title">AKA</h1>
+          <p class="side-label">Rojo</p>
+        </div>
+
+        <output id="aka-score" class="score" aria-live="polite">0</output>
+
+        <div class="score-actions" aria-label="Puntos para aka">
+          <button class="senshu-button" type="button" data-senshu="aka" aria-pressed="false">
+            Senshu
+          </button>
+          <button class="score-button" type="button" data-side="aka" data-points="1">
+            Yuko
+          </button>
+          <button class="score-button" type="button" data-side="aka" data-points="2">
+            Waza-Ari
+          </button>
+          <button class="score-button" type="button" data-side="aka" data-points="3">
+            Ippon
+          </button>
+        </div>
+      </section>
+
+      <aside class="control-panel" aria-label="Controles del combate">
+        <div class="timer-block">
+          <p class="round-label">Kumite</p>
+          <output id="timer" class="timer" aria-live="polite">01:30</output>
+        </div>
+
+        <div class="main-controls">
+          <button id="toggle-timer" class="control-button primary" type="button">Hajime</button>
+          <button id="reset-match" class="control-button" type="button">Reset</button>
+        </div>
+
+        <div class="adjust-controls" aria-label="Ajustar tiempo">
+          <button class="control-button compact" type="button" data-adjust="-10">-10s</button>
+          <button class="control-button compact" type="button" data-adjust="10">+10s</button>
+        </div>
+
+        <div class="subtract-controls" aria-label="Quitar puntos">
+          <button class="control-button compact" type="button" data-subtract="aka">-1</button>
+          <button class="control-button compact" type="button" data-subtract="ao">-1</button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite">Listo</p>
+      </aside>
+
+      <section class="fighter fighter-ao" aria-labelledby="ao-title">
+        <div class="fighter-header">
+          <h1 id="ao-title">AO</h1>
+          <p class="side-label">Azul</p>
+        </div>
+
+        <output id="ao-score" class="score" aria-live="polite">0</output>
+
+        <div class="score-actions" aria-label="Puntos para ao">
+          <button class="senshu-button" type="button" data-senshu="ao" aria-pressed="false">
+            Senshu
+          </button>
+          <button class="score-button" type="button" data-side="ao" data-points="1">
+            Yuko
+          </button>
+          <button class="score-button" type="button" data-side="ao" data-points="2">
+            Waza-Ari
+          </button>
+          <button class="score-button" type="button" data-side="ao" data-points="3">
+            Ippon
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
